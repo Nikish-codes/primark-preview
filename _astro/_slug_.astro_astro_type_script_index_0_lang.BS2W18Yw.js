@@ -1,0 +1,1 @@
+import{t as e}from"./motion.Co4dDNRB.js";e();var t=document.querySelector(`[data-ov]`);t&&new IntersectionObserver((e,n)=>e.forEach(e=>{e.isIntersecting&&(t.classList.add(`is-in`),n.disconnect())}),{threshold:.25}).observe(t);
